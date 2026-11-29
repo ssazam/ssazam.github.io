@@ -1,6 +1,7 @@
 # Site wide configuration
 
 title: Shams | AIML Resident | Apple
+url: "https://shams.pairml.com"
 locale: en_US
 logo: logo.png
 home-page: https://www.purdue.edu/

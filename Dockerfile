@@ -1,12 +1,8 @@
-FROM ruby:2.7
-
-RUN gem install bundler -v '2.1.2'
-
-ADD ./Gemfile /web/Gemfile
-ADD ./Gemfile.lock /web/Gemfile.lock
-
-EXPOSE 4000
+FROM ruby:3.4.13-bookworm
 
 WORKDIR /web
-
+COPY Gemfile Gemfile.lock ./
+ENV BUNDLE_FROZEN=true
 RUN bundle install
+
+EXPOSE 4000

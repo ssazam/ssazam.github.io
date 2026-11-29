@@ -1,37 +1,20 @@
 ---
-layout: slide
-title: Example Reveal.js Presentation Deck
-excerpt: A sample file showing the correct markup for creating a Reveal.js slide deck"
-theme: simple
-transition: convex
+layout: post
+title: Example Presentation
+excerpt: How to publish a presentation as a web page with Jekyll Academic.
 tags: [presentation]
 category: presentation
 ---
-<section data-markdown>
-
-# Reveal.js and Jekyll Academic
-
-
-</section>
-
-<section data-markdown>
 ## HTML or Markdown
-Reveal.js works with either. Use whatever you are more comfortable with.
 
-</section>
+Write each section under a Markdown heading. You can also include HTML for figures or tables.
 
-<section data-markdown>
-## Works Anywhere
+## Present from a browser
 
-By creating presentations using Reveal.js and hosting them on your Jekyll Academic site you will have access to them anywhere. No need to worry about software compatibility, no need to sign in to email accounts on public machines. Simply load your website and select the presentation.
+Open the presentation’s link on any computer with a browser. Readers can scroll through the material or use the browser’s print command to save a PDF.
 
-</section>
-<section data-markdown>
-## More Information
+## Publish another presentation
 
-Jekyll Academic includes everything that you need in order to make Reveal.js work. Copy this file and edit it to begin making your own slide deck.  
+Copy this post into `_posts` with a new date, filename, and title. Keep `category: presentation` in the front matter so Jekyll lists it on the [presentations page]({% link presentations.md %}).
 
-For more information about all of the options available in Reveal.js please the [Reveal.js Demo Website](https://lab.hakim.se/reveal-js/#/)
-
-
-</section>
+The original version of this example used Reveal.js. Its [interactive demo](https://revealjs.com/demo/) shows how slide navigation works.
